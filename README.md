@@ -49,7 +49,7 @@ nix profile install github:Microck/reddit-cli
 
 ### github releases
 
-download the archive for your os and cpu from [releases](https://github.com/Microck/reddit-cli/releases), check it against the sha-256 manifest, and put `reddit` (or `reddit.exe`) on your `PATH`. builds cover linux (glibc) and macos on x64 and arm64, plus windows on x64.
+download the archive for your os and cpu from [releases](https://github.com/Microck/reddit-cli/releases), check it against the sha-256 manifest, and put `reddit` (or `reddit.exe`) on your `PATH`. builds cover linux (glibc 2.17 or newer) and macos on x64 and arm64, plus windows on x64.
 
 homebrew, scoop and aur templates live in [packaging/](packaging/).
 

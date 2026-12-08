@@ -8,7 +8,7 @@ reddit --help
 ```
 
 The postinstall script downloads and verifies the binary for this package
-version. It supports Linux with glibc and macOS on x64 and ARM64, and Windows
+version. It supports Linux with glibc 2.17 or newer and macOS on x64 and ARM64, and Windows
 on x64. Leave npm lifecycle scripts enabled during installation. The package
 requires Node.js 18 or later.
 
